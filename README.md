@@ -30,7 +30,7 @@ My work sits where **architecture, hands-on engineering and knowledge sharing** 
 | | |
 |---|---|
 | 🏢 **Founder** | [InnovaticT Technologies](https://innovatict.com): M365 consulting, migration delivery and corporate training |
-| 💼 **Current role** | Tech Lead · SME · Solution Architect at **Hyperstrato**, leading a team of ~10 engineers and leads |
+| 💼 **Current role** | Solution Architect at **Agyom**, delivering enterprise cross-tenant Microsoft 365 migrations |
 | 🤝 **Advisory** | Part of an advisory team working with **Microsoft MVPs and the Microsoft product team** |
 | 🎓 **Training** | Close to **10,000 engineers and end users** trained across HCL, TD SYNNEX, JSW, Hitachi and others |
 | 🔭 **Building now** | Approval-gated **agentic automation** for M365 migration and operations |
@@ -200,7 +200,8 @@ flowchart LR
 | Organization | Role and impact |
 |---|---|
 | **InnovaticT Technologies** | Founder: M365 architecture, migration delivery and corporate technical training |
-| **Hyperstrato** | Tech Lead, SME and Solution Architect for M365 programs; leads a team of ~10 |
+| **Agyom** *(current)* | Solution Architect: cross-tenant SharePoint and Teams migration delivery |
+| **Hyperstrato** | Tech Lead, SME and Solution Architect for M365 programs; led a team of ~10 |
 | **NTT DATA** | Cross-tenant Microsoft 365 migrations |
 | **Infosys** | Helped set up an enterprise support business line |
 | **Concentrix** | Premier support line of business across the Comcast, NBC and TELUS environments |
